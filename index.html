@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árbol de Navidad - Partículas</title>
+    <link rel="stylesheet" href="arbol-particulas.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <!-- ELIMINA ESTA LÍNEA: <source src="TU_MUSICA_AQUI.mp3" type="audio/mpeg"> -->
+</head>
+<body>
+    
+    <!-- Capa de desvanecido inicial -->
+    <div class="fade-overlay" id="fadeOverlay"></div>
+    
+    <!-- Estrellas de fondo -->
+    <div class="stars" id="stars"></div>
+    
+    <h1 class="titulo">Feliz Navidad</h1>
+
+    <canvas id="treeCanvas"></canvas>
+    <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+            <p class="click-text">Haz clic aquí :3</p>
+        </div>
+    </div>
+
+    <!-- Carta que se despliega -->
+    <div class="letter-container" id="letterContainer">
+        <div class="letter">
+            <button class="close-btn" id="closeBtn">✕</button>
+            <h2 class="letter-title">Olaaa Feliz Navidad Alee :3</h2>
+            <div class="letter-content">
+                <p>Enserio espero aunque esta navidad sera diferente te la pases muy bien porque considero que eres una persona unica, tan unica que siempre me sorprende y me llena de alegria espero hagas y logres todas tus metas porque yo se que tu eres muy capaz y espero que jamas lo dudes.</p>
+                <p> Estamos a pocos dias de terminar este año y quiero aprovechar para decirte que me alegra haberte conocido,  agradezco que haya sido parte de este año tan especial y espero que sigas siendo parte de...</p>
+           
+            </div>
+
+            <!-- Imagen de música -->
+            <div class="music-image-container">
+                <img src="cigarettes.jpg" 
+                     alt="Reproducir música" 
+                     class="music-image"
+                     id="musicImageBtn">
+                <p class="song-title">opera house - cigarettes after sex</p>
+                <p class="music-text">Da click en la imagen 👀</p>
+                <!-- Añade este mensaje de estado -->
+                <p class="music-status" id="musicStatus"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- AUDIO CORREGIDO -->
+    <audio id="christmasMusic" loop preload="metadata">
+        <source src="ytmp3free.cc_cigarettes-after-sex-opera-house-lyrics-sub-espaolenglish-youtubemp3free.org.mp3" type="audio/mpeg">
+        <source src="music.mp3" type="audio/mpeg"> <!-- Versión alternativa -->
+        Tu navegador no soporta audio HTML5.
+    </audio>
+    
+    <script src="arbol-particulas.js"></script>
+</body>
+</html>

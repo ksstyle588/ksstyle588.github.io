@@ -1,0 +1,12 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+ background: linear-gradient(135deg, #740303 0%, #c90707 100%);
+}
+h1{
+    text-align: center;
+      font-family: 'Brush Script MT', cursive;
+}
